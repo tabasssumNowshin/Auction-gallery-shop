@@ -20,7 +20,7 @@ const Blog = ({handleclick}) => {
             
           
             <div className="border-1 py-6 border-gray-200 rounded-2xl ">
-              <div className="grid grid-cols-9      font-medium  text-black text-xl">
+              <div className="grid grid-cols-9    font-medium  text-black text-xl">
                 <h3 className="col-span-6 text-center font-bold">Item </h3>
                 <h3 className="text-center">Current Bid</h3>
                 <h3 className="text-center">Time Left</h3>

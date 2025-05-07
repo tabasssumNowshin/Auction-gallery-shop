@@ -1,9 +1,6 @@
 import React from 'react';
 
-
 const Cart = ({selectItem,price,handleDelete}) => {
-    
-    
     return (
         <div className='border-2 border-gray-100 p-6'>
             <div className='pb-6 border-b-2 border-gray-200'>
@@ -31,7 +28,7 @@ const Cart = ({selectItem,price,handleDelete}) => {
                                  <img className='w-[30px]' src="Delete.png" alt="" />
                                 </button>
                                 </div>
-                                <div className='flex justify-around py-4 font-bold font-xl'>
+                                <div className='flex justify-around py-4 font-bold'>
                                     <p>${item.currentBidPrice}</p>
                                     <p>Bid:{item.bidsCount}</p>
                                 </div>

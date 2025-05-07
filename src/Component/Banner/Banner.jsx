@@ -5,7 +5,7 @@ const Banner = () => {
         <section>
             
             <div
-  className="hero min-h-[80vh] my-4"
+  className="hero min-h-[80vh] mt-4"
   style={{
     backgroundImage:
       "url(./img/Banner-min.jpg)",
