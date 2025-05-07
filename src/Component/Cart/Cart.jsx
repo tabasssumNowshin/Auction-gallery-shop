@@ -1,8 +1,50 @@
 import React from 'react';
 
-const Cart = () => {
+const Cart = ({selectItem,price}) => {
     return (
-        <div>
+        <div className='border-2 border-gray-100 p-6'>
+            <div className='pb-6 border-b-2 border-gray-200'>
+                <div className='flex gap-2'>
+                    <img className='w-[32px]' src="fvrt-icon.png" alt="" />
+                    <h1 className='text-2xl'>Favourite Item</h1>
+                </div>
+            </div>
+
+            {
+                selectItem.length==0 ?(
+                <div className='font-medium my-6 border-b-2 border-gray-200'>
+                    <h3 className='text-2xl text-center'>No Favourite Yet</h3>
+                    <p className='mb-6'>Click the heart icon on any item to add it to your favorites</p>
+    
+                </div>
+                ):
+                (
+                    selectItem.map((item) =>
+                        <div>
+                            <div className='border-2 border-gray-200 p-4 m-4 shadow-xl'>
+                                <h2 className='text-xl font-medium'>{item.title}</h2>
+                                <div className='flex gap-4 py-4 font-semibold'>
+                                    <p>{item.currentBidPrice}</p>
+                                    <p>Bid:{item.bidsCount}</p>
+                                </div>
+
+
+                            </div>
+                    
+                        </div>
+                
+                    )
+                )
+                
+            }    
+                    
+            
+            
+            
+                <div className='flex justify-around'>
+                    <p>Total Bid Ammount: </p>
+                    <p>${price}</p>
+                </div>
             
         </div>
     );

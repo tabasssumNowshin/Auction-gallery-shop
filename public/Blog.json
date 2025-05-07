@@ -1,52 +1,68 @@
 [
+  
     {
       "id":"1",
-      "item": "Vintage Leica M3 Camera",
-      "current_bid": "$2,850",
-      "time_left": "2 Days left",
-      "img":"https://i.postimg.cc/kXw0Rg6Z/Bid1-min.png"
+      "title": "Vintage Leica M3 Camera",
+      "currentBidPrice": "2850",
+      "description": "A classic Leica M3 camera, highly sought after by collectors.",
+      "timeLeft": "2 Days left",
+      "image":"https://i.postimg.cc/kXw0Rg6Z/Bid1-min.png",
+      "bidsCount":"12"
     },
+
     {
        "id":"2",
-      "item": "1965 Gibson SG Standard Electric Guitar",
-      "current_bid": "$2,850",
-      "time_left": "2 Days left",
-      "img":"https://i.postimg.cc/BnLmZSx2/Bid2-min.png"
+      "title": "1965 Gibson SG Standard Electric Guitar",
+      "description": "A vintage 1965 Gibson SG guitar in excellent condition.",
+      "currentBidPrice": "2840",
+      "timeLeft": "2 Days left",
+      "image":"https://i.postimg.cc/BnLmZSx2/Bid2-min.png",
+      "bidsCount":"155"
     },
     {
       "id":"3",
-      "item": "Original Apple Macintosh 128K (1984)",
-      "current_bid": "$2,850",
-      "time_left": "2 Days left",
-      "img":"https://i.postimg.cc/s2hKhZKh/Bid3-min.png"
+      "title": "Original Apple Macintosh 128K (1984)",
+      "description": "The very first Macintosh computer, a piece of tech history.",
+      "currentBidPrice": "2780",
+      "timeLeft": "2 Days left",
+      "image":"https://i.postimg.cc/s2hKhZKh/Bid3-min.png",
+      "bidsCount":"13"
     },
     {
       "id":"4",
-      "item": "Rolex Submariner 16610",
-      "current_bid": "$2,850",
-      "time_left": "2 Days left",
-      "img":"https://i.postimg.cc/d3q9pNF2/Bid4-min.png"
+      "title": "Rolex Submariner 16610",
+      "description": "A timeless Rolex Submariner watch in pristine condition.",
+      "currentBidPrice": "2950",
+      "timeLeft": "2 Days left",
+      "image":"https://i.postimg.cc/d3q9pNF2/Bid4-min.png",
+      "bidsCount":"16"
     },
     {
       "id":"5",
-      "item": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
-      "current_bid": "$2,850",
-      "time_left": "2 Days left",
-      "img":"https://i.postimg.cc/9FQpBkJV/Bid5-min.png"
+      "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+      "description": "A rare first edition copy of the classic novel.",
+      "currentBidPrice": "7850",
+      "timeLeft": "2 Days left",
+      "image":"https://i.postimg.cc/9FQpBkJV/Bid5-min.png",
+      "bidsCount":"20"
     },
     { 
       "id":"6",
-      "item": "Mid-Century Modern Eames Lounge Chair",
-      "current_bid": "$2,850",
-      "time_left": "2 Days left",
-      "img":"https://i.postimg.cc/85GdfXj2/Bid6-min.png"
+      "title": "Mid-Century Modern Eames Lounge Chair",
+      "description": "An iconic Eames Lounge Chair from the mid-century modern era.",
+      "currentBidPrice": "3850",
+      "timeLeft": "2 Days left",
+      "image":"https://i.postimg.cc/85GdfXj2/Bid6-min.png",
+      "bidsCount":"30"
     },
     {    
       "id":"7",
-      "item": "Banksy Original Screen Print",
-      "current_bid": "$2,850",
-      "time_left": "2 Days left",
-      "img":"https://i.postimg.cc/prXDq9Qk/Bid7-min.png"
+      "title": "Banksy Original Screen Print",
+      "description": "An original screen print by the renowned artist Banksy.",
+      "currentBidPrice": "2890",
+      "timeLeft": "2 Days left",
+      "image":"https://i.postimg.cc/prXDq9Qk/Bid7-min.png",
+      "bidsCount":"11"
     }
   ]
   
