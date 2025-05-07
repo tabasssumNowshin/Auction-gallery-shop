@@ -38,7 +38,7 @@ function App() {
       <div>
       <Banner></Banner>
       </div>  
-      <section className='bg-[#EBF0F5] '>
+      <section className='bg-[#EBF0F5] pb-6 '>
       <div className='container mx-auto'>
         <h1 className='text-2xl font-bold pt-24'>Active Auctions</h1>
         <p className='text-lg mb-6'>Discover and bid on extraordinary items </p>

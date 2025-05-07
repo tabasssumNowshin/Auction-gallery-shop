@@ -2,8 +2,8 @@ import React from 'react';
 
 const Cart = ({selectItem,price,handleDelete}) => {
     return (
-        <div className='border-2 border-gray-100 p-6'>
-            <div className='pb-6 border-b-2 border-gray-200'>
+        <div className='border-2 border-b-2 border-gray-900 p-6 rounded-2xl '>
+            <div className='pb-6 border-b-2 border-gray-900'>
                 <div className='flex gap-2'>
                     <img className='w-[32px]' src="fvrt-icon.png" alt="" />
                     <h1 className='text-2xl'>Favourite Item</h1>
@@ -12,7 +12,7 @@ const Cart = ({selectItem,price,handleDelete}) => {
 
             {
                 selectItem.length==0 ?(
-                <div className='font-medium my-6 border-b-2 border-gray-200'>
+                <div className='font-medium my-6 border-2 px-2 rounded-2xl border-b-2 border-gray-900'>
                     <h3 className='text-2xl text-center'>No Favourite Yet</h3>
                     <p className='mb-6'>Click the heart icon on any item to add it to your favorites</p>
     
@@ -21,7 +21,7 @@ const Cart = ({selectItem,price,handleDelete}) => {
                 (
                     selectItem.map((item) =>
                         <div>
-                            <div className='border-2 border-gray-200 p-4 m-4 shadow-xl'>
+                            <div className='border-2 border-gray-900 p-4 m-4 shadow-xl rounded-2xl'>
                                 <div className='flex justify-between'>
                                 <h2 className='text-xl font-medium'>{item.title}</h2>
                                 <button onClick={()=>handleDelete(item.id)} >

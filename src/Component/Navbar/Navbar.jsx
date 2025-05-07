@@ -9,7 +9,7 @@ const Navbar = () => {
     <a className="text-xl text-[#003EA4] font-bold">Auction<span className='text-[#FFD337]'>Gallery</span></a>
   </div>
   <div className="navbar-center hidden lg:flex">
-    <ul className="menu menu-horizontal px-1 text-lg">
+    <ul className="menu menu-horizontal px-1 text-lg font-semibold">
       <li><a>Home</a></li>
       <li><a>Auctions</a></li>
       <li><a>Catagories</a></li>

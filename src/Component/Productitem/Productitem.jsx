@@ -11,7 +11,7 @@ const Productitem = ({product,handleclick}) => {
     return (
         <div>
             
-            <div className="grid grid-cols-9 gap-2  border-t-2 border-gray-100 py-2 pl-4  ">
+            <div className="grid grid-cols-9 gap-2  border-t-2 border-gray-900 py-2 pl-4  ">
       <div className="col-span-6 p-r-4 text-lg rounded-lg border-gray-200 text-black">
         
 

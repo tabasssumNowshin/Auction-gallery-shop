@@ -15,7 +15,7 @@ const Banner = () => {
 >
   
    <div className='container mx-auto text-left'>
-      <h1 className="text-2xl font-semibold text-[#FFFFFF]">Bid on Unique Items from <br /> Around the World</h1>
+      <h1 className="text-2xl font-bold text-[#FFFFFF]">Bid on Unique Items from <br /> Around the World</h1>
       <p className="py-4 text-[#FFFFFF] ">
       Discover rare collectibles, luxury goods, and vintage <br />treasures in our curated auctions...
       </p>
