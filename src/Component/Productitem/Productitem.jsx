@@ -21,7 +21,7 @@ const Productitem = ({product,handleclick}) => {
         </div>
       </div>
       
-      <p className="text-center font-medium py-4">{currentBidPrice}</p>
+      <p className="text-center font-medium py-4">${currentBidPrice}</p>
       <p className=" font-medium py-4">{timeLeft}</p>
 
       <button disabled={status} onClick={handleSelect} className={`mx-10 my-2 w-[1.8em] h-[1.8em] ${

@@ -5,7 +5,10 @@ import Blog from './Component/Blog/Blog'
 import Footer from './Component/Footer/Footer'
 import Navbar from './Component/Navbar/Navbar'
 import Cart from './Component/Cart/Cart'
+import { ToastContainer,toast } from "react-toastify";
+
 import { useState } from 'react'
+
 
 function App() {
   const [selectItem,setSelectItem]=useState([]);
@@ -15,6 +18,13 @@ function App() {
     
     setSelectItem([...selectItem,product])
     setPrice((prevPrice) => prevPrice + bidPrice);
+  }
+  const handleDelete=(id) =>{
+    const removeItem = selectItem.filter(p => p.id!==id)
+    setSelectItem(removeItem)
+
+
+
   }
   
   
@@ -36,7 +46,11 @@ function App() {
           <Blog handleclick={handleclick}></Blog>
         </div>
         <div className='text-xl font-bold'>
-          <Cart selectItem={selectItem} price={price}></Cart>
+        <div>
+            {/* Other components */}
+            <ToastContainer position="top-right" autoClose={3000} />
+        </div>
+          <Cart selectItem={selectItem} handleDelete={handleDelete} price={price}></Cart>
         </div>
         </div>
       </div>
