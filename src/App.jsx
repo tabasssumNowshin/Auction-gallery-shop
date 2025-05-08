@@ -26,10 +26,6 @@ function App() {
     const removeItem = selectItem.filter(p => p.id!==id)
     setSelectItem(removeItem);
     setPrice((price) => price - currentBidPrice)
-    
-   
-
-
 
   }
   const removenotify = () =>{
@@ -50,19 +46,19 @@ function App() {
   return (
     <>
       
-    <div className='container mx-auto'>
+    <div className='container mx-auto poppins-regular'>
       <Navbar></Navbar>
     </div>
-      <div>
+      <div className='poppins-regular'>
       <Banner></Banner>
       </div>  
-      <section className='bg-[#EBF0F5] pb-6 '>
+      <section className='bg-[#EBF0F5] pb-6 poppins-regular '>
       <div className='container mx-auto'>
         <h1 className='text-2xl font-bold pt-24'>Active Auctions</h1>
         <p className='text-lg mb-6'>Discover and bid on extraordinary items </p>
         <div className='flex gap-26'>
         <div>
-          <Blog handleclick={handleclick} addNotify={addNotify}></Blog>
+          <Blog handleclick={handleclick}  selectItem={selectItem} addNotify={addNotify}></Blog>
         </div>
         <div className='text-xl font-bold'>
         
@@ -73,7 +69,7 @@ function App() {
       
 
       </section>
-      <div>
+      <div className='poppins-regular'>
         <Footer></Footer>
       </div>
     

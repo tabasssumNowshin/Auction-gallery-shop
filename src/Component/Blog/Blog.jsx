@@ -3,7 +3,7 @@ import Productitem from '../Productitem/Productitem';
 
 
 
-const Blog = ({handleclick,addNotify}) => {
+const Blog = ({handleclick,addNotify,selectItem}) => {
     const [products,setProduct]=useState([])
     
 
@@ -22,9 +22,9 @@ const Blog = ({handleclick,addNotify}) => {
             <div className="border-1 py-6 border-gray-900 ">
               <div className="grid grid-cols-9    font-medium  text-black text-xl">
                 <h3 className="col-span-6 text-center font-bold">Item </h3>
-                <h3 className="text-center">Current Bid</h3>
-                <h3 className="text-center">Time Left</h3>
-                <h3 className="text-center">Bid Now</h3>
+                <h3 className="text-center pr-4">Current Bid</h3>
+                <h3 className="text-center pr-4">Time Left</h3>
+                <h3 className="text-center pr-4">Bid Now</h3>
               </div>
               </div>
              
@@ -32,7 +32,7 @@ const Blog = ({handleclick,addNotify}) => {
             
             <div>
                 {
-                  products.map((product) => <Productitem key={product.bidsCount} product = {product} handleclick={handleclick} addNotify={addNotify}></Productitem>)  
+                  products.map((product) => <Productitem key={product.id} product = {product} handleclick={handleclick}  selectItem={selectItem} addNotify={addNotify}></Productitem>)  
                 }
 
             </div>

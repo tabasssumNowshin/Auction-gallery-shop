@@ -20,7 +20,7 @@ const Cart = ({selectItem,price,handleDelete,notify}) => {
                 ):
                 (
                     selectItem.map((item) =>
-                        <div>
+                        <div key={item.id}> 
                             <div className='border-2 border-gray-900 p-4 m-4 shadow-xl rounded-2xl'>
                                 <div className='flex justify-between'>
                                 <h2 className='text-xl font-medium'>{item.title}</h2>
