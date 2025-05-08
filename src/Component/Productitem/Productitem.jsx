@@ -4,7 +4,7 @@ const Productitem = ({product,handleclick, addNotify,selectItem}) => {
     
     const {image, title, currentBidPrice, timeLeft,id} = product;
     const handleSelect=()=>{
-      handleclick(product,currentBidPrice)
+      handleclick(product,currentBidPrice);
       
     }
     const isAddedToCart = selectItem.some((item) => item.id === id);
