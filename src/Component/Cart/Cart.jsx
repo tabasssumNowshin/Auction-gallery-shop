@@ -1,6 +1,6 @@
 import React from 'react';
 
-const Cart = ({selectItem,price,handleDelete}) => {
+const Cart = ({selectItem,price,handleDelete,notify}) => {
     return (
         <div className='border-2 border-b-2 border-gray-900 p-6 rounded-2xl '>
             <div className='pb-6 border-b-2 border-gray-900'>
@@ -24,7 +24,7 @@ const Cart = ({selectItem,price,handleDelete}) => {
                             <div className='border-2 border-gray-900 p-4 m-4 shadow-xl rounded-2xl'>
                                 <div className='flex justify-between'>
                                 <h2 className='text-xl font-medium'>{item.title}</h2>
-                                <button onClick={()=>handleDelete(item.id)} >
+                                <button onClick={() => { handleDelete(item.id,item.currentBidPrice); notify(); }}>
                                  <img className='w-[30px]' src="Delete.png" alt="" />
                                 </button>
                                 </div>

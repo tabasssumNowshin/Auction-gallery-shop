@@ -5,6 +5,7 @@ import Blog from './Component/Blog/Blog'
 import Footer from './Component/Footer/Footer'
 import Navbar from './Component/Navbar/Navbar'
 import Cart from './Component/Cart/Cart'
+import { ToastContainer, toast } from 'react-toastify'
 
 
 import { useState } from 'react'
@@ -14,18 +15,35 @@ function App() {
   const [selectItem,setSelectItem]=useState([]);
   const [price, setPrice] = useState(0);
   const handleclick=(product,currentBidPrice)=>{
-    const bidPrice = JSON.parse(currentBidPrice);
+    
     
     setSelectItem([...selectItem,product])
-    setPrice((prevPrice) => prevPrice + bidPrice);
+    setPrice((price) => price + currentBidPrice);
+    
   }
-  const handleDelete=(id) =>{
+  const handleDelete=(id,currentBidPrice) =>{
+    
     const removeItem = selectItem.filter(p => p.id!==id)
-    setSelectItem(removeItem)
+    setSelectItem(removeItem);
+    setPrice((price) => price - currentBidPrice)
+    
+   
 
 
 
   }
+  const removenotify = () =>{
+    
+    toast.error("Remove Cart Item"),{
+      
+    };
+  } 
+    
+
+  const addNotify = () => 
+    
+    toast.success("Add Cart Item");
+  
   
   
 
@@ -44,11 +62,11 @@ function App() {
         <p className='text-lg mb-6'>Discover and bid on extraordinary items </p>
         <div className='flex gap-26'>
         <div>
-          <Blog handleclick={handleclick}></Blog>
+          <Blog handleclick={handleclick} addNotify={addNotify}></Blog>
         </div>
         <div className='text-xl font-bold'>
         
-          <Cart selectItem={selectItem} handleDelete={handleDelete} price={price}></Cart>
+          <Cart  selectItem={selectItem} handleDelete={handleDelete} notify={removenotify} price={price}></Cart>
         </div>
         </div>
       </div>
@@ -60,7 +78,7 @@ function App() {
       </div>
     
       
-     
+      <ToastContainer />
       
     </>
   )

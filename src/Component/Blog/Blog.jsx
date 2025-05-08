@@ -3,7 +3,7 @@ import Productitem from '../Productitem/Productitem';
 
 
 
-const Blog = ({handleclick}) => {
+const Blog = ({handleclick,addNotify}) => {
     const [products,setProduct]=useState([])
     
 
@@ -32,7 +32,7 @@ const Blog = ({handleclick}) => {
             
             <div>
                 {
-                  products.map((product) => <Productitem key={product.bidsCount} product = {product} handleclick={handleclick}></Productitem>)  
+                  products.map((product) => <Productitem key={product.bidsCount} product = {product} handleclick={handleclick} addNotify={addNotify}></Productitem>)  
                 }
 
             </div>
